@@ -121,5 +121,11 @@
 	nano authorized_keys
 	Ajouter la clé publique
 	
+# Supprimer l'accès par mot de passe
 
+	sudo nano /etc/ssh/sshd_config
 
+	PubkeyAuthentication yes
+	PasswordAuthentication no
+	KbdInteractiveAuthentication no
+	
